@@ -1,11 +1,27 @@
-pandas
-numpy
-scikit-learn
-xgboost
-mlflow
-shap
-streamlit
-matplotlib
-bandit
-safety
-pytest
+# Core scientific stack
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+
+# Machine learning
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# MLOps
+mlflow==3.7.0
+
+# API
+flask==3.0.3
+gunicorn==22.0.0; platform_system != "Windows"
+
+# Frontend
+streamlit==1.36.0
+requests==2.32.3
+
+# Utilities
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+
+# Optional future model (do not install yet on Windows)
+# xgboost==2.0.3
